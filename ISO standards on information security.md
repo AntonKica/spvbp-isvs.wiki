@@ -1,16 +1,20 @@
+---
+source-book: BSI-Standard 200-1
+source-chapter: 2.1.1 ISO standards on information security
+---
 ## ISO/IEC 27000 
 Information security management systems – Overview and vocabulary
 - provides an overview of:
-	- information security management systems - [ISMS](Glossary#ISMS)
+	- information security management systems - [ISMS](ISMS)
 	- correlations of the different standards of the ISO/IEC 2700x family
- - also includes the basic terms and definitions for ISMSs
+ - also includes the basic terms and definitions for [ISMS](ISMS)s
 
 ## ISO/IEC 27001 
 Information security management systems – Requirements
 - an international standard on information security management also allowing for certification
-- provides normative specifications regarding the implementation, operation, and enhancement of a [ISMS](Glossary#ISMS)
+- provides normative specifications regarding the implementation, operation, and enhancement of a [ISMS](ISMS)
 - the readers are not provided with any assistance for practical implementation
-- the requirements oriented on a lifecycle model also referred to as [PDCA](Glossary#PDCA) cycle
+- the requirements oriented on a lifecycle model also referred to as PDCA cycle
 
 ## ISO/IEC 27002 
 Code of practice for information security controls
@@ -20,7 +24,7 @@ Code of practice for information security controls
 
 ## ISO/IEC 27004 
 Monitoring, measurement, analysis and evaluation
--  addresses the evaluation of the implementation and efficiency of an ISMS
+-  addresses the evaluation of the implementation and efficiency of an [ISMS](ISMS)
 based on different variables
 
 ## ISO/IEC 27005 
@@ -33,13 +37,13 @@ Information security risk management
 Requirements for bodies providing audit and certification of information security
 management systems
 - specifies requirements regarding the accreditation of certification bodies for
-[ISMS](Glossary#ISMS)s and also addresses specifics of the [ISMS](Glossary#ISMS) certification processes
+[ISMS](ISMS)s and also addresses specifics of the [ISMS](ISMS) certification processes
 
 ## ISO/IEC 27009 
 Sector-specific application of ISO/IEC 27001 – Requirements
-- describes how sector-specific enhancements may be incorporated in an ISMS according to [ISO/IEC 27001](<#ISO/IEC 27001>) in the future and be taken into account as requirements there
+- describes how sector-specific enhancements may be incorporated in an [ISMS](ISMS) according to [ISO/IEC 27001](<#ISO/IEC 27001>) in the future and be taken into account as requirements there
 - for this, individual safeguards from the annex of [ISO/IEC 27001](<#ISO/IEC 27001>) can be enhanced and complemented
 
-# ISO/IEC 27010 – ISO/IEC 27019
-Sector-specific standards 
+## Sector-specific standards 
+ ISO/IEC 27010 – ISO/IEC 27019
 - many sector-specific standards (e.g. ISO/IEC 27019 for the energy industry) are developed based on the [ISO/IEC 27009](<#ISO/IEC 27009>)

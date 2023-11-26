@@ -1,8 +1,12 @@
+---
+source-book: BSI-Standard 200-1
+source-chapter: 2 Introduction to information security
+---
 - information security has the objective of protecting information of any type and origin 
 - information might be stored on paper, in IT systems, or even inside the users’ head
 - IT security focuses on the protection of electronically stored information and its processing
 
-- the classical basic values of information security include confidentiality, integrity, and availability - [CIA](Glossary#CIA)
+- the classical basic values of information security include confidentiality, integrity, and availability - CIA
 - further generic umbrella terms in the field of information security, for example, include authenticity, reliability, reliableness, resilience, and non-repudiation
 
 ## IT security versus information security and cyber security
@@ -12,4 +16,4 @@
 - the field of action of classical IT security is expanded to the entire cyberspace under the term “cyber security”
 - cyber security includes the entire information technology connected to the Internet and comparable networks and also includes communications, applications, processes, and processed information based thereon
 
-Continue to [ISO standards on information security]] and [[BSI publications and standards on information security]]
+Continue to [[ISO standards on information security]] and [[BSI publications and standards on information security]]
