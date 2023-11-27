@@ -2,7 +2,7 @@
 source-book: BSI-Standard 200-1
 source-chapter: 2.1.2 Selected BSI publications and standards on information security
 ---
- ## IT-Grundschutz
+## IT-Grundschutz
 IT-Grundschutz is a holistic approach regarding the implementation of an appropriate information security for organisations of any type and size.
 - offers an efficient and effective tool for selecting and adapting adequate
 safeguards regarding the safe handling of information for an organisation
@@ -15,7 +15,7 @@ the users
 Information security management systems ([ISMS](Glossary#ISMS))
 - defines general requirements for an ([ISMS](Glossary#ISMS))
 - it is described which safe-guards can be used to generally initiate, control, and monitor information security in an organisation
-- compatible with the [ISO/IEC 27001](<ISO standards on information security#ISO/IEC 27001>),  takes into account the terms defined in ISO standard [ISO/IEC 27000](<ISO standards on information security#ISO/IEC 27000>) and [ISO/IEC 27002](<ISO standards on information security#ISO/IEC 27002>)
+- compatible with the [ISO/IEC 27001](ISO%20standards%20on%20information%20security.md#ISO/IEC%2027001 standards on information security#ISO/IEC 27001>),  takes into account the terms defined in ISO standard [ISO/IEC 27000](ISO%20standards%20on%20information%20security.md#ISO/IEC%2027000 standards on information security#ISO/IEC 27000>) and [ISO/IEC 27002](ISO%20standards%20on%20information%20security.md#ISO/IEC%2027002 standards on information security#ISO/IEC 27002>)
 - provides readers with a systematic guide for implementing the requirements for an [ISMS](Glossary#ISMS)
 
 ## BSI-Standard 200-2
