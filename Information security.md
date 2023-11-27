@@ -9,7 +9,7 @@ source-chapter: 2 Introduction to information security
 - the classical basic values of information security include confidentiality, integrity, and availability - CIA
 - further generic umbrella terms in the field of information security, for example, include authenticity, reliability, reliableness, resilience, and non-repudiation
 
-- overview of [BSI standards](<BSI publications and standards on information security>) and [ISO standards](<ISO standards on information security>) on information security
+- overview of [BSI standards](BSI%20publications%20and%20standards%20on%20information%20security.md publications and standards on information security>) and [ISO standards](ISO%20standards%20on%20information%20security.md standards on information security>) on information security
 ## IT security versus information security and cyber security
 - distinguishing between whether information is processed using information technology, communications technology, or on paper is no longer up-to-date
 - the term “information security” instead of "IT security" is more comprehensive and more appropriate
