@@ -10,7 +10,7 @@ source-chapter: 3.2.2 Description of the information security process
 	- the security objectives are determined
 	- security strategy is drawn up containing the basic statements on how the set objectives should be achieved
 2. implementing the plan and carrying out the project,
-	- [security strategy](Security%20strategy.md strategy>) is implemented with the help of the security concept and an appropriate security organisation structure
+	- [security strategy](<Security strategy>) is implemented with the help of the security concept and an appropriate security organisation structure
 3. performance review and/or monitoring the achievement of objectives, and
 	- regularly examining whether the framework conditions (e.g. laws, objectives of the organisation, or the environment) have changed 
 	- regularly examining whether the security concept and organisation have proven to be effective and efficient

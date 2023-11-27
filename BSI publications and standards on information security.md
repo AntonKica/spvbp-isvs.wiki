@@ -12,11 +12,11 @@ the users
 ![[Overview of BSI publications on security management.png]]
 
 ##  BSI-Standard 200-1
-Information security management systems ([ISMS](Glossary#ISMS))
-- defines general requirements for an ([ISMS](Glossary#ISMS))
+Information security management systems ([ISMS](<ISMS>))
+- defines general requirements for an ([ISMS](<ISMS>))
 - it is described which safe-guards can be used to generally initiate, control, and monitor information security in an organisation
-- compatible with the [ISO/IEC 27001](ISO%20standards%20on%20information%20security.md#ISO/IEC%2027001 standards on information security#ISO/IEC 27001>),  takes into account the terms defined in ISO standard [ISO/IEC 27000](ISO%20standards%20on%20information%20security.md#ISO/IEC%2027000 standards on information security#ISO/IEC 27000>) and [ISO/IEC 27002](ISO%20standards%20on%20information%20security.md#ISO/IEC%2027002 standards on information security#ISO/IEC 27002>)
-- provides readers with a systematic guide for implementing the requirements for an [ISMS](Glossary#ISMS)
+- compatible with the [ISO/IEC 27001](<ISO standards on information security#ISO/IEC 27001 standards on information security#ISO/IEC 27001>),  takes into account the terms defined in ISO standard [ISO/IEC 27000](<ISO standards on information security#ISO/IEC 27000 standards on information security#ISO/IEC 27000>) and [ISO/IEC 27002](<ISO standards on information security#ISO/IEC 27002 standards on information security#ISO/IEC 27002>)
+- provides readers with a systematic guide for implementing the requirements for an [ISMS](<ISMS>)
 
 ## BSI-Standard 200-2
 IT-Grundschutz methodology
@@ -28,12 +28,12 @@ IT-Grundschutz methodology
 	- how to maintain and improve information security during routine operation
  -  different methodologies are offered depending on the level of security aimed at and the information to be secured
 ## BSI-Standard 200-3
-Risk analysis on the basis of [IT-Grundschutz](#IT-Grundschutz)
+Risk analysis on the basis of [IT-Grundschutz](<#IT-Grundschutz>)
 -  describes how a simplified analysis of risks for information processing can be carried out
-- based on the elementary threats described in the [IT-Grundschutz compendium](#<IT-Grundschutz compendium>)
-- forms the basis for drawing up the [IT-Grundschutz](#IT-Grundschutz) modules
+- based on the elementary threats described in the [IT-Grundschutz compendium](<#IT-Grundschutz compendium>)
+- forms the basis for drawing up the [IT-Grundschutz](<#IT-Grundschutz>) modules
 
 ## BSI-Standard 200-4
 Business continuity management
 - a methodology for establishing and maintaining an agency or company-wide business continuity management is explained
-- builds upon the [IT-Grundschutz methodology](#IT-Grundschutz methodology) “standard safeguards” and reasonably complements this methodology
+- builds upon the [IT-Grundschutz methodology](<#IT-Grundschutz methodology>) “standard safeguards” and reasonably complements this methodology

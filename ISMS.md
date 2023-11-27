@@ -14,4 +14,4 @@ The part of the management system dealing with information security is referred 
 		- security concept 
 		- security organisation
 
-		- requires a [security strategy](Security%20strategy.md strategy>), has a [lifecycle](The%20lifecycle%20in%20information%20security.md lifecycle in information security>) and is a [continuous process](Description%20of%20the%20information%20security%20process.md of the information security process>)
+		- requires a [security strategy](<Security strategy>), has a [lifecycle](<The lifecycle in information security>) and is a [continuous process](<Description of the information security process>)
