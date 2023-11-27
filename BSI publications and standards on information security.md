@@ -9,7 +9,7 @@ safeguards regarding the safe handling of information for an organisation
 - designed to be adapted modularly to different deployment environments by
 the users
 
-![[Overview of BSI publications on security management.png]]
+![Overview of BSI publications on security management.png](<Overview of BSI publications on security management.png>)
 
 ##  BSI-Standard 200-1
 Information security management systems ([ISMS](<ISMS>))
